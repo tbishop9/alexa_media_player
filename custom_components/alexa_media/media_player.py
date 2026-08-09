@@ -78,6 +78,7 @@ SUPPORT_ALEXA = (
     | MediaPlayerEntityFeature.SELECT_SOURCE
     | MediaPlayerEntityFeature.SHUFFLE_SET
     | MediaPlayerEntityFeature.REPEAT_SET
+    | MediaPlayerEntityFeature.MEDIA_ANNOUNCE
 )
 
 TRANSPORT_FEATURES: dict[str, MediaPlayerEntityFeature] = {
